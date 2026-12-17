@@ -29,7 +29,6 @@ trees, four-cycle densities, and a multiscale counting argument.
 [LaTeX manuscript](./drafts/erdos-gyarfas-function-20261217/main.tex)
 
 **Status:** Unrefereed preliminary draft. Uploaded December 17, 2026.
-Independent mathematical verification pending.
 
 ### Common independent sets in $K_{s_1}$-free, $\ldots$, $K_{s_k}$-free graphs
 
@@ -53,7 +52,7 @@ independent-set counting result of Andrades, Campos and Morris.
 [LaTeX manuscript](./drafts/mixed-off-diagonal-ramsey-20261009/common_independent_sets_mixed_cliques.tex)
 
 **Status:** Unrefereed preliminary draft. Source revised October 8, 2026;
-uploaded October 9, 2026. Independent mathematical verification pending.
+uploaded October 9, 2026.
 
 ## Search terms
 
