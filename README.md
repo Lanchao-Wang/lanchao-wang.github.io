@@ -8,7 +8,28 @@ combinatorics.
 [Publications](https://lanchao-wang.github.io/publications.html)
 
 
-## Current research draft
+## Current research drafts
+
+### A superlogarithmic lower bound for the Erdős–Gyárfás function
+
+A preliminary research draft on the **generalised Ramsey number** $f(n,4,3)$,
+the minimum number of colours needed in an edge-colouring of $K_n$ in
+which every copy of $K_4$ receives at least three colours.
+The draft claims that for some absolute constant $c>0$ and all sufficiently large $n$,
+
+$
+f(n,4,3)>\log n\,(\log\log n)^c.
+$
+
+This would answer the 1997 question of Erdős and Gyárfás in the affirmative,
+improving the logarithmic lower bound of Fox and Sudakov. The proof uses
+a reduction to colourings without large rainbow cliques, marked partition
+trees, four-cycle densities, and a multiscale counting argument.
+
+[LaTeX manuscript](./drafts/erdos-gyarfas-function-20261217/main.tex)
+
+**Status:** Unrefereed preliminary draft. Uploaded December 17, 2026.
+Independent mathematical verification pending.
 
 ### Common independent sets in $K_{s_1}$-free, $\ldots$, $K_{s_k}$-free graphs
 
@@ -41,6 +62,8 @@ multicolor Ramsey numbers; mixed Ramsey numbers; generalized Ramsey theory;
 $r(s_1,\ldots,s_k,t)$; $r(3,4,t)$; $r(4,4,t)$;
 $K_s$-free graphs; triangle-free graphs; common independent sets;
 finite projective geometry; entropy compression; orthogonal rectangles;
-rectangle occupancy; projection-closed covering families.
+rectangle occupancy; projection-closed covering families;
+Erdős–Gyárfás function; Erdős–Gyárfás problem; $(4,3)$-colourings;
+$f(n,4,3)$; superlogarithmic lower bounds; almost monochromatic $K_4$.
 
 Corrections and mathematical comments are welcome.
