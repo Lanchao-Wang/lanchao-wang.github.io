@@ -2,7 +2,7 @@
 
 **Manuscript:** *Common independent sets in $K_{s_1}$-free, $\ldots$, $K_{s_k}$-free graphs.*
 
-[Read the LaTeX manuscript](./common_independent_sets_mixed_cliques.tex) ·
+[Read the PDF](./common_independent_sets_mixed_cliques.pdf) · [Read the LaTeX manuscript](./common_independent_sets_mixed_cliques.tex)
 
 ## Overview
 

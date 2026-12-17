@@ -17,15 +17,17 @@ the minimum number of colours needed in an edge-colouring of $K_n$ in
 which every copy of $K_4$ receives at least three colours.
 The draft claims that for some absolute constant $c>0$ and all sufficiently large $n$,
 
-$
+$$
 f(n,4,3)>\log n\,(\log\log n)^c.
-$
+$$
 
 This would answer the 1997 question of Erdős and Gyárfás in the affirmative,
 improving the logarithmic lower bound of Fox and Sudakov. The proof uses
 a reduction to colourings without large rainbow cliques, marked partition
 trees, four-cycle densities, and a multiscale counting argument.
 
+[Detailed research note and keywords](./drafts/erdos-gyarfas-function-20261217/README.md) ·
+[PDF](./drafts/erdos-gyarfas-function-20261217/main.pdf) ·
 [LaTeX manuscript](./drafts/erdos-gyarfas-function-20261217/main.tex)
 
 **Status:** Unrefereed preliminary draft. Uploaded December 17, 2026.
@@ -49,6 +51,7 @@ independent-set counting result of Andrades, Campos and Morris.
 
 [Read the draft overview](./drafts/mixed-off-diagonal-ramsey-20261009/) ·
 [Detailed research note and keywords](./drafts/mixed-off-diagonal-ramsey-20261009/README.md) ·
+[PDF](./drafts/mixed-off-diagonal-ramsey-20261009/common_independent_sets_mixed_cliques.pdf) ·
 [LaTeX manuscript](./drafts/mixed-off-diagonal-ramsey-20261009/common_independent_sets_mixed_cliques.tex)
 
 **Status:** Unrefereed preliminary draft. Source revised October 8, 2026;
